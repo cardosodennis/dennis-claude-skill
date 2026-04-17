@@ -1,0 +1,8 @@
+{
+  "name": "dennis-skills",
+  "version": "1.0.0",
+  "description": "Personal Claude skills — Jira sync, Obsidian utilities and workflow automation.",
+  "author": {
+    "name": "Dennis Cardoso"
+  }
+}

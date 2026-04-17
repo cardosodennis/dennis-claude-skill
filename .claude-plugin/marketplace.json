@@ -1,0 +1,14 @@
+{
+  "name": "dennis-skills",
+  "owner": {
+    "name": "Dennis Cardoso"
+  },
+  "plugins": [
+    {
+      "name": "dennis-skills",
+      "source": "./",
+      "description": "Personal Claude skills for Jira sync and Obsidian workflow automation",
+      "version": "1.0.0"
+    }
+  ]
+}
