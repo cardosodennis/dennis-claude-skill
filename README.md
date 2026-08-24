@@ -7,6 +7,7 @@ Personal Claude Code skills for workflow automation.
 | Skill | Comando | Descrição |
 |---|---|---|
 | `jira-task-sync` | `/jira-sync` | Sincroniza status dos tickets Jira com `tasks.md` no vault Obsidian |
+| `vault-workflow-setup` | `/vault-workflow-setup` | Runbook para reconfigurar o Claude Code numa máquina nova (vault, CLAUDE.md, MCP servers, plugins, convenções) |
 
 ## Installation
 
